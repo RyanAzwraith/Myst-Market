@@ -12,9 +12,9 @@ from app.features.item.schema import ItemResolution
 from app.features.order.schema import Address as AddressSchema
 from app.features.order.schema import Order as OrderSchema
 from app.features.order.schema import OrderSummary
-from app.interfaces.database_schemas.Order import Order as OrderInterface
+from app.database.order import Order as OrderInterface
 
-from ..common import (
+from ..utils import (
     LOST_ORDER_STATUSES,
     SUCCESSFUL_ORDER_STATUSES,
     execute_page,

@@ -27,8 +27,8 @@ pytest_plugins = (
 )
 
 from app.api.dependencies import get_db
-from app.interfaces.database import Database
-from app.interfaces.media_system import MediaSystem
+from app.database.interface import Database
+from app.interfaces.media_system.interface import MediaSystem
 
 
 @pytest.fixture

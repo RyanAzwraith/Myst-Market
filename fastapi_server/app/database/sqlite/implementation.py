@@ -6,18 +6,16 @@ from sqlalchemy import create_engine
 from sqlalchemy.engine import Engine
 from sqlalchemy.orm import Session, sessionmaker
 
-from app.interfaces.database import Database
-from app.interfaces.database_schemas.Item import Item
-from app.interfaces.database_schemas.Media import Media
-from app.interfaces.database_schemas.Order import Order
-from app.interfaces.database_schemas.Payment import Payment
-from app.interfaces.database_schemas.Product import Product
-from app.interfaces.database_schemas.Review import Review
-from app.interfaces.database_schemas.Sale import Sale
-from app.interfaces.database_schemas.User import User
+from app.database.interface import Database
+from app.database.item import Item
+from app.database.media import Media
+from app.database.order import Order
+from app.database.payment import Payment
+from app.database.product import Product
+from app.database.review import Review
+from app.database.sale import Sale
+from app.database.user import User
 
-from .models import address as _address_model
-from .models import payment as _payment_model
 from .queries.sale import SqliteSale
 from .queries.product import SqliteProduct
 from .queries.review import SqliteReview

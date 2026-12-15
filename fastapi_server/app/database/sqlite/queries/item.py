@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.core.exceptions import ContentNotFoundException
 from app.features.item.schema import ItemResolution, ItemSummary
-from app.interfaces.database_schemas.Item import Item as ItemInterface
+from app.database.item import Item as ItemInterface
 
 from ..models.association_tables import sale_product
 from ..models.product import Product as ProductModel

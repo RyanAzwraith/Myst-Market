@@ -10,8 +10,8 @@ from sqlalchemy import select
 
 from app.core.config import init_config
 from app.features.auth.service import hash_password
-from app.implementations.database.sqlite.Base import Base
-from app.implementations.database.sqlite.models import (
+from app.database.sqlite.Base import Base
+from app.database.sqlite.models import (
     Address,
     Item,
     Media,
@@ -23,10 +23,10 @@ from app.implementations.database.sqlite.models import (
     Stock,
     User,
 )
-from app.implementations.database.sqlite.models.association_tables import (
+from app.database.sqlite.models.association_tables import (
     sale_product,
 )
-from app.implementations.database.sqlite.sqlite import SqliteDatabase
+from app.database.sqlite.implementation import SqliteDatabase
 
 
 DATA_DIRECTORY = Path(__file__).resolve().with_name("data")

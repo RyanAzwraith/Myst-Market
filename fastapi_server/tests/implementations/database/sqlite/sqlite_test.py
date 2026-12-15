@@ -1,13 +1,13 @@
 import pytest
 
-from app.implementations.database.sqlite.queries.item import SqliteItem
-from app.implementations.database.sqlite.queries.media import SqliteMedia
-from app.implementations.database.sqlite.queries.order import SqliteOrder
-from app.implementations.database.sqlite.queries.payment import SqlitePayment
-from app.implementations.database.sqlite.queries.product import SqliteProduct
-from app.implementations.database.sqlite.queries.review import SqliteReview
-from app.implementations.database.sqlite.queries.sale import SqliteSale
-from app.implementations.database.sqlite.queries.user import SqliteUser
+from app.database.sqlite.queries.item import SqliteItem
+from app.database.sqlite.queries.media import SqliteMedia
+from app.database.sqlite.queries.order import SqliteOrder
+from app.database.sqlite.queries.payment import SqlitePayment
+from app.database.sqlite.queries.product import SqliteProduct
+from app.database.sqlite.queries.review import SqliteReview
+from app.database.sqlite.queries.sale import SqliteSale
+from app.database.sqlite.queries.user import SqliteUser
 
 
 @pytest.mark.medium

@@ -1,7 +1,7 @@
 
-import type { Server } from "@/interfaces/server"
-import { httpImplementation } from "@/implementations/server/http"
-import { mockImplementation } from "@/implementations/server/mock"
+import type { Server } from "@/server/interface"
+import { httpImplementation } from "@/server/http/implementation"
+import { mockImplementation } from "@/server/mock/implementation"
 
 import { config } from "./config"
 

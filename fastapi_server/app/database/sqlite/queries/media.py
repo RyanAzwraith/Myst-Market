@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 
 from app.core.exceptions import ContentNotFoundException, ValidationException
 from app.features.media.schema import MediaDetail
-from app.interfaces.database_schemas.Media import Media as MediaInterface
+from app.database.media import Media as MediaInterface
 
 from ..models.media import Media as MediaModel
 

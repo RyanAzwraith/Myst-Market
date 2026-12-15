@@ -13,13 +13,14 @@
 * [X] Media
 * [X] Refactor
 * [X] Styling
-* [ ] Deploy
+* [x] Deploy
 
 ---
 
 Loose Ends
 
 - improve styling
+- refactor resend, sqlite dependencies
 - give item resolution sale data
 - stock updates
 - improve health endpoint
@@ -33,8 +34,8 @@ Loose Ends
 - improve ErrorMsgs and Loading
 - refactor form fields so it takes required
 - Make Performace periods work
-- implement datawharehouse
-- optomize
+- implement data wharehouse
+- optimize
 
 Bugs
 

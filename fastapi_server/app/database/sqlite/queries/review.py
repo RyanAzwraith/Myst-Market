@@ -10,12 +10,12 @@ from app.core.exceptions import (
     ContentNotFoundException,
 )
 from app.features.review.schema import Review as ReviewSchema
-from app.interfaces.database_schemas.Review import (
+from app.database.review import (
     ProductReviews,
     Review as ReviewInterface,
 )
 
-from ..common import get_model, validate_pagination
+from ..utils import get_model, validate_pagination
 from ..models.product import Product as ProductModel
 from ..models.review import Review as ReviewModel
 from ..models.user import User as UserModel

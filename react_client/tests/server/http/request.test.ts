@@ -10,7 +10,7 @@ import {
     authRequest,
     getHealth,
     request,
-} from "@/implementations/server/http/request"
+} from "@/server/http/request"
 
 const authMocks = vi.hoisted(() => ({
     state: {

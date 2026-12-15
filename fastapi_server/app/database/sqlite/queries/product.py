@@ -23,9 +23,9 @@ from app.core.exceptions import (
 from app.features.product.schema import Product as ProductSchema
 from app.features.product.schema import ProductAnalytics
 from app.features.sale.schema import SaleSummary
-from app.interfaces.database_schemas.Product import Product as ProductInterface
-
-from ..common import (
+from app.database.product import Product as ProductInterface
+    
+from ..utils import (
     LOST_ORDER_STATUSES,
     SUCCESSFUL_ORDER_STATUSES,
     execute_page,

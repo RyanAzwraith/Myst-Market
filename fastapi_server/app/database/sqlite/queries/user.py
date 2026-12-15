@@ -18,12 +18,12 @@ from sqlalchemy.orm import Session
 from app.core.exceptions import ConflictException, ContentNotFoundException
 from app.features.user.schema import User as UserSchema
 from app.features.user.schema import UserAnalytics
-from app.interfaces.database_schemas.User import (
+from app.database.user import (
     User as UserInterface,
     UserCredentials,
 )
 
-from ..common import (
+from ..utils import (
     LOST_ORDER_STATUSES,
     SUCCESSFUL_ORDER_STATUSES,
     execute_page,

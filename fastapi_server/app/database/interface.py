@@ -2,14 +2,14 @@ from abc import ABC, abstractmethod
 from typing import Generator
 from sqlalchemy.orm import Session
 
-from .database_schemas.Media import Media
-from .database_schemas.Order import Order
-from .database_schemas.Item import Item
-from .database_schemas.Payment import Payment
-from .database_schemas.Product import Product
-from .database_schemas.Review import Review
-from .database_schemas.Sale import Sale
-from .database_schemas.User import User
+from .media import Media
+from .order import Order
+from .item import Item
+from .payment import Payment
+from .product import Product
+from .review import Review
+from .sale import Sale
+from .user import User
 
 class Database(ABC):
 

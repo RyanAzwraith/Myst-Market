@@ -4,11 +4,11 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.core.exceptions import ConflictException
-from app.interfaces.database_schemas.Payment import (
+from app.database.payment import (
     Payment as PaymentInterface,
 )
 
-from ..common import get_model
+from ..utils import get_model
 from ..models.order import Order as OrderModel
 from ..models.payment import Payment as PaymentModel
 from ..models.user import User as UserModel

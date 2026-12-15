@@ -4,7 +4,7 @@ from unittest.mock import MagicMock
 import pytest
 
 from app.core.exceptions import ContentNotFoundException
-from app.implementations.media_system import root_folder as root_module
+from app.interfaces.media_system.root_folder import implementation as root_module
 from app.features.media.schema import EntityType
 from tests.implementations.media_system.fixtures import (
     media_record_factory,

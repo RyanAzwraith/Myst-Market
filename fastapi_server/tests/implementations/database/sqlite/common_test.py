@@ -2,12 +2,12 @@ import pytest
 from sqlalchemy import select
 
 from app.core.exceptions import ContentNotFoundException
-from app.implementations.database.sqlite.common import (
+from fastapi_server.app.database.sqlite.utils import (
     execute_page,
     get_model,
     validate_pagination,
 )
-from app.implementations.database.sqlite.models.user import User
+from app.database.sqlite.models.user import User
 from tests.implementations.database.sqlite.fixtures import (
     user_model_factory,
 )

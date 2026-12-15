@@ -2,7 +2,7 @@ from fastapi import Request, Depends
 from fastapi.security import HTTPBearer
 from typing import Generator
 
-from app.interfaces.database import Database
+from app.database.interface import Database
 from app.features.user.schema import User
 
 from app.core.exceptions import (

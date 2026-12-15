@@ -3,7 +3,7 @@ from types import SimpleNamespace
 import pytest
 
 from app.features.media.schema import EntityType
-from app.implementations.media_system.root_folder import RootFolder
+from app.interfaces.media_system.root_folder.implementation import RootFolder
 
 
 def root_folder_factory(tmp_path) -> RootFolder:

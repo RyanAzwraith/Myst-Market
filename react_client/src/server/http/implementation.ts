@@ -1,11 +1,11 @@
-import type * as Interface from "@/interfaces/server"
+import type * as Interface from "@/server/interface"
 
 import { 
     actionRequest, 
     authRequest, 
     request 
-} from "./http/request"
-import { serverRoutes } from "./http/serverRoutes"
+} from "./request"
+import { serverRoutes } from "./serverRoutes"
 
 export {
     httpImplementation,

@@ -2,19 +2,18 @@ from datetime import date, timedelta
 
 import pytest
 
-from app.implementations.database.sqlite import models as _models
-from app.implementations.database.sqlite.Base import Base
-from app.implementations.database.sqlite.models.address import Address
-from app.implementations.database.sqlite.models.item import Item
-from app.implementations.database.sqlite.models.media import Media
-from app.implementations.database.sqlite.models.order import Order
-from app.implementations.database.sqlite.models.payment import Payment
-from app.implementations.database.sqlite.models.product import Product
-from app.implementations.database.sqlite.models.review import Review
-from app.implementations.database.sqlite.models.sale import Sale
-from app.implementations.database.sqlite.models.stock import Stock
-from app.implementations.database.sqlite.models.user import User
-from app.implementations.database.sqlite.sqlite import SqliteDatabase
+from app.database.sqlite.Base import Base
+from app.database.sqlite.models.address import Address
+from app.database.sqlite.models.item import Item
+from app.database.sqlite.models.media import Media
+from app.database.sqlite.models.order import Order
+from app.database.sqlite.models.payment import Payment
+from app.database.sqlite.models.product import Product
+from app.database.sqlite.models.review import Review
+from app.database.sqlite.models.sale import Sale
+from app.database.sqlite.models.stock import Stock
+from app.database.sqlite.models.user import User
+from app.database.sqlite.implementation import SqliteDatabase
 
 
 def user_model_factory(

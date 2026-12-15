@@ -2,7 +2,7 @@ import {
     test as base, expect, request, type Page, type APIRequestContext
 } from '@playwright/test'
 
-import { serverRoutes } from '@/implementations/server/http/serverRoutes'
+import { serverRoutes } from '@/server/http/serverRoutes'
 import { PageRoutes } from '@/app/PageRoutes'
 
 const sampleUserData = {

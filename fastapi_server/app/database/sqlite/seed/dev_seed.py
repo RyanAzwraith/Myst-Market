@@ -12,8 +12,8 @@ from faker import Faker
 from app.core.config import init_config
 from app.features.order.schema import Status
 from app.features.auth.service import hash_password
-from app.implementations.database.sqlite.Base import Base
-from app.implementations.database.sqlite.models import (
+from app.database.sqlite.Base import Base
+from app.database.sqlite.models import (
     Address,
     Item,
     Media,
@@ -25,7 +25,7 @@ from app.implementations.database.sqlite.models import (
     Stock,
     User,
 )
-from app.implementations.database.sqlite.sqlite import SqliteDatabase
+from app.database.sqlite.implementation import SqliteDatabase
 
 
 SEED = 20261022

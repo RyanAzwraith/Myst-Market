@@ -2,9 +2,9 @@ import { beforeEach, describe, expect, it, vi } from "vitest"
 
 import { config } from "@/core"
 import { useAuthState } from "@/features/auth"
-import { httpImplementation } from "@/implementations/server/http"
-import { serverRoutes } from "@/implementations/server/http/serverRoutes"
-import { userFactory } from "../../factories/user"
+import { httpImplementation } from "@/server/http/implementation"
+import { serverRoutes } from "@/server/http/serverRoutes"
+import { userFactory } from "../factories/user"
 
 function jsonResponse(body: unknown, status = 200) {
     return new Response(JSON.stringify(body), {

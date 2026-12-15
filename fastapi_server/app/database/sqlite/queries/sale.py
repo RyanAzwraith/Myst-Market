@@ -18,9 +18,9 @@ from sqlalchemy.orm import Session
 from app.core.exceptions import ConflictException, ContentNotFoundException
 from app.features.sale.schema import Sale as SaleSchema
 from app.features.sale.schema import SaleAnalytics
-from app.interfaces.database_schemas.Sale import Sale as SaleInterface
+from app.database.sale import Sale as SaleInterface
 
-from ..common import (
+from ..utils import (
     LOST_ORDER_STATUSES,
     execute_page,
     get_model,

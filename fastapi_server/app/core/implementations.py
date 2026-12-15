@@ -1,10 +1,10 @@
 from app.utils.create_singleton import create_singleton
 
-from app.interfaces.database import Database
-from app.interfaces.media_system import MediaSystem
+from app.database.interface import Database
+from app.interfaces.media_system.interface import MediaSystem
 
-from app.implementations.database.sqlite.sqlite import SqliteDatabase
-from app.implementations.media_system.root_folder import RootFolder
+from app.database.sqlite.implementation import SqliteDatabase
+from app.interfaces.media_system.root_folder.implementation import RootFolder
 
 def init_database_implementation(config) -> Database:
     match config.database_implementation:

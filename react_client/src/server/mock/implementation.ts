@@ -1,4 +1,4 @@
-import type * as Interface from "@/interfaces/server"
+import type * as Interface from "@/server/interface"
 import type * as App from "@/features/app/schema"
 import type { MediaDetail } from "@/features/media/schema"
 import type * as Item from "@/features/item/schema"
@@ -8,23 +8,23 @@ import type * as Review from "@/features/review/schema"
 import type * as Sale from "@/features/sale/schema"
 import type * as User from "@/features/user/schema"
 
-import addressesData from "../../../mock_data/addresses.json"
-import itemsData from "../../../mock_data/items.json"
-import ordersData from "../../../mock_data/orders.json"
-import productsData from "../../../mock_data/products.json"
-import reviewsData from "../../../mock_data/reviews.json"
-import saleProductsData from "../../../mock_data/sale_product.json"
-import salesData from "../../../mock_data/sales.json"
-import stockData from "../../../mock_data/stock.json"
-import usersData from "../../../mock_data/users.json"
+import addressesData from "./data/addresses.json"
+import itemsData from "./data/items.json"
+import ordersData from "./data/orders.json"
+import productsData from "./data/products.json"
+import reviewsData from "./data/reviews.json"
+import saleProductsData from "./data/sale_product.json"
+import salesData from "./data/sales.json"
+import stockData from "./data/stock.json"
+import usersData from "./data/users.json"
 
 const productImageFiles = import.meta.glob(
-    "../../../mock_data/media/product/*.png",
+    "./data/media/product/*.png",
     { eager: true, import: "default", query: "?url" },
 ) as Record<string, string>
 
 const saleImageFiles = import.meta.glob(
-    "../../../mock_data/media/sale/*.png",
+    "./data/media/sale/*.png",
     { eager: true, import: "default", query: "?url" },
 ) as Record<string, string>
 

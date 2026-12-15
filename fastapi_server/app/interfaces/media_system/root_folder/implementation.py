@@ -5,7 +5,7 @@ from pathlib import Path
 from secrets import token_hex
 
 from app.core.exceptions import ContentNotFoundException
-from app.interfaces.media_system import MediaSystem
+from app.interfaces.media_system.interface import MediaSystem
 
 
 class RootFolder(MediaSystem):
